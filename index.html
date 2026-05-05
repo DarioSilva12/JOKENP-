@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>jokenpô</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>JOKENPÔ</h1>
+
+        <div class="buttons">
+            <button class="paper" onclick="playhuman('paper')">&#9995;</button>
+            <button class="rock" onclick="playhuman('rock')">&#9994;</button>
+            <button class="scissors" onclick="playhuman('scissors')">&#9996;</button>
+        </div>
+
+
+        <p id="resultado"></p>
+        <p class="you-score">sua pontuação: <span id="pontuacao">0</span></p>
+        <p class="computer-score">pontuação do computador: <span id="pontuacao-computador">0</span></p>
+
+
+    </div>
+
+</body>
+
+<script src="./scripts.js"></script>
+
+</html>

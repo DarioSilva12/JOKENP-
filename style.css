@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    
+    background-image: url(./assets/fundo.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+    
+}
+
+.container {
+    background-color: rgba(11, 204, 162, 0.623);
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    
+}
+
+.buttons {
+    margin-top: 11px;
+}
+
+button {
+    padding: 10px;
+    font-size: 50px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease-in-out;
+    border-radius: 10px;
+}
+
+button:hover {
+    opacity: 0.4;
+    
+}
+
+p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+
+.paper {
+    background-color: #0a06ee;
+}
+
+.rock {
+    background-color: #f119c3;
+}
+
+.scissors {
+    background-color: #ccee09;
+}
+
+p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+#pontuacao {
+    color: #0a06ee;
+}
+
+#pontuacao-computador {
+    color: #e909c3;
+}
